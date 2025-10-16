@@ -1,0 +1,10 @@
+{
+  "reservations": [],
+  "devices": {
+    "31654805-a14a-485a-a8c9-3c67f055a03c": {
+      "house": "32",
+      "deviceLabel": "dispositivo",
+      "createdAt": "2025-10-14T20:53:01.910+02:00"
+    }
+  }
+}

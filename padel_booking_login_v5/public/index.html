@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎾 Pista de Pádel — Mirabueno 4</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>🎾 Pista de Pádel — Mirabueno 4</h1>
+    <div id="houseBadge" class="badge hidden"></div>
+  </header>
+
+  <main id="mainContent" class="hidden">
+    <section class="controls">
+      <label for="datePicker">Fecha (máx. 48 h exactas):</label>
+      <input type="date" id="datePicker" />
+      <button id="refreshBtn">Ver horarios</button>
+    </section>
+
+    <section class="slots">
+      <h2>Horarios</h2>
+      <div id="slotsContainer" class="grid"></div>
+    </section>
+
+    <section class="rules">
+      <h2>Normas de uso</h2>
+      <ul>
+        <li>La pista solo se podrá reservar máximo 48 horas antes.</li>
+        <li>No está permitido pasarse de la hora indicada.</li>
+        <li>Solo se puede reservar una vez al día por casa.</li>
+        <li>La pista de pádel se encontrará inicialmente cerrada y, después del juego, deberá volver a cerrarse con llave.</li>
+        <li>Solo se permitirá el uso de la pista con ropa adecuada.</li>
+        <li>La pista es única y exclusivamente para jugar al pádel.</li>
+        <li>Si no vas a usar tu reserva, cancélala cuanto antes.</li>
+        <li>Si usas luz artificial, se ruega apagarla al acabar.</li>
+        <li>Uso limitado a propietarios y/o acompañados por ellos.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h3>Acceso por casa</h3>
+      <label>Número de casa</label>
+      <input type="number" id="houseInput" min="1" max="36" placeholder="1-36"/>
+      <label>Contraseña</label>
+      <input type="password" id="pwdInput" placeholder="********"/>
+      <label>Nombre del dispositivo (opcional)</label>
+      <input type="text" id="deviceLabel" placeholder="Ej: iPhone Juan"/>
+      <div class="modal-actions">
+        <button id="loginBtn">Entrar</button>
+      </div>
+      <p id="loginError" class="error"></p>
+    </div>
+  </div>
+
+  <template id="slotTpl">
+    <div class="slot">
+      <div class="left">
+        <div class="hour"></div>
+        <div class="meta">
+          <span class="weather">--</span>
+        </div>
+      </div>
+      <button class="action"></button>
+    </div>
+  </template>
+
+  <script src="/script.js"></script>
+</body>
+</html>

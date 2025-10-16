@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin · 🎾 Pista de Pádel — Mirabueno 4</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>Admin · 🎾 Pista de Pádel — Mirabueno 4</h1>
+    <div class="badge">Panel</div>
+  </header>
+
+  <main>
+    <section id="adminLoginSection" class="card">
+      <h2>Acceso administrador</h2>
+      <div class="row">
+        <input id="adminUser" placeholder="Usuario" value="admin"/>
+        <input id="adminPass" type="password" placeholder="Contraseña"/>
+        <button id="adminLoginBtn">Entrar</button>
+      </div>
+      <p id="adminLoginMsg" class="muted"></p>
+    </section>
+
+    <section id="adminApp" class="hidden">
+      <div class="toolbar">
+        <button id="tabReservas" class="tab active">Reservas</button>
+        <button id="tabDevices" class="tab">Dispositivos</button>
+        <a id="btnExport" class="button" href="/api/admin/export" target="_blank">Descargar JSON</a>
+        <div id="adminWeather" class="badge"></div>
+      </div>
+
+      <div id="viewReservas">
+        <div id="reservasList" class="list"></div>
+      </div>
+
+      <div id="viewDevices" class="hidden">
+        <div id="devicesList" class="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>
